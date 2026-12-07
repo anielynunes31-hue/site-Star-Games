@@ -55,12 +55,18 @@ a{
     bottom: 0;
     background-color: #FF8C52;
     width: 100%;
+    display: flex;
+    justify-content: center;
+    color: azure;
 }
 .rodape-contato{
     position: absolute;
     bottom: 0;
     background-color: #FF8C52;
     width: 100%;
+    display: flex;
+    justify-content: center;
+    color: azure;
 }
 .flex-end{
     justify-content: end;
